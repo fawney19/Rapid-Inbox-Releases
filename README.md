@@ -1,6 +1,8 @@
 # Rapid Inbox Releases
 
-Public binary releases for Rapid Inbox. Source code remains private.
+基于: https://github.com/wendaochangsheng/Rapid-Inbox 的Rust重构版
+
+需要25端口服务器部署, env中可以更改后端端口号 和 管理员密码
 
 ## Install
 
